@@ -1,0 +1,6 @@
+{
+    "tenant_id": "tenant-acme-corp",
+    "app_name": "ecommerce-api",
+    "ingestion_endpoint": "http://localhost:8080",
+    "log_file_path": "./app.log"
+}
